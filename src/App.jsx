@@ -3,17 +3,17 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 
-import Home from "./pages/Home";
-import About from "./pages/About";
-import Doctors from "./pages/Doctors";
-import DoctorDetails from "./pages/DoctorDetails";
-import Contact from "./pages/Contact";
-import Dashboard from "./pages/Dashboard";
+import Home from "./Pages/Home";
+import About from "./Pages/About";
+import Doctors from "./Pages/Doctors";
+import DoctorDetails from "./Pages/DoctorDetails";
+import Contact from "./Pages/Contact";
+import Dashboard from "./Pages/Dashboard";
 
-import Services from "./pages/Services";
-import Emergency from "./pages/services/Emergency";
-import Pharmacy from "./pages/services/Pharmacy";
-import Laboratory from "./pages/services/Laboratory";
+import Services from "./Pages/Services";
+import Emergency from "./Pages/services/Emergency";
+import Pharmacy from "./Pages/services/Pharmacy";
+import Laboratory from "./Pages/services/Laboratory";
 
 import { HospitalProvider } from "./context/HospitalContext";
 
